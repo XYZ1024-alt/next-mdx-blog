@@ -1,0 +1,18 @@
+---
+title: "Comments Integration Notes"
+date: "2026-05-08"
+description: "A test article for verifying that the Giscus comment block appears below the MDX body."
+category: "Engineering"
+tags: ["Giscus", "Comments", "Testing"]
+---
+
+This article is useful for checking the bottom of the detail page.
+
+After the MDX body, the page should render the Giscus comment container when comments are enabled in `blog.config.ts`.
+
+## Things To Check
+
+- The article content renders first
+- The comments section appears below the content
+- The page does not show comments when Giscus is disabled
+- The script is not inserted until the client component mounts

@@ -1,0 +1,19 @@
+---
+title: "Content as a System"
+date: "2026-05-12"
+description: "Why a simple file-based writing workflow is enough for an early personal blog."
+category: "Writing"
+tags: ["Content", "Workflow", "MDX"]
+---
+
+The first version of a blog does not need a database, admin panel, or publishing workflow.
+
+It needs a reliable place for writing and a predictable way to turn files into pages.
+
+## Why Files Work
+
+MDX files are easy to review, easy to back up, and easy to version. They also keep the content close to the code that renders it.
+
+For this project, every post lives in `src/content/posts`.
+
+That gives the project a clear rule: if a file exists there and has valid frontmatter, it can become a page.

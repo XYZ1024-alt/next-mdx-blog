@@ -1,0 +1,29 @@
+---
+title: "MDX Content Checklist"
+date: "2026-05-13"
+description: "A small checklist for testing MDX rendering across headings, lists, code, and links."
+category: "Engineering"
+tags: ["MDX", "Testing", "Next.js"]
+---
+
+This article exists to test common MDX output in the blog detail page.
+
+## Basic Markdown
+
+The renderer should handle paragraphs, headings, unordered lists, inline code, and external links.
+
+- This is a list item
+- This is another list item
+- This item includes `inline code`
+
+Visit [Next.js](https://nextjs.org) to test link styling.
+
+## Code Block
+
+```ts
+export function formatTitle(title: string) {
+  return title.trim();
+}
+```
+
+If the code block scrolls horizontally on narrow screens, the article layout is behaving correctly.
